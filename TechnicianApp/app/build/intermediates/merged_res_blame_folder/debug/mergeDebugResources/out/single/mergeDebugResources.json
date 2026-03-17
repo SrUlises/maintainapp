@@ -1,0 +1,150 @@
+[
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\layout_fragment_diagnostico.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\layout\\fragment_diagnostico.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\layout_fragment_refacciones.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\layout\\fragment_refacciones.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\drawable_ic_tech_logo.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\drawable\\ic_tech_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\layout_fragment_ordenes.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\layout\\fragment_ordenes.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\drawable_ic_orders.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\drawable\\ic_orders.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\menu_menu_bottom_nav.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\menu\\menu_bottom_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\layout_fragment_orden_detalle.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\layout\\fragment_orden_detalle.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\drawable_ic_qr.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\drawable\\ic_qr.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\raw_anim_check.json.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\raw\\anim_check.json"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\layout_fragment_dashboard.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\layout_item_orden.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\layout\\item_orden.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\layout_dialog_cantidad.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\layout\\dialog_cantidad.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\layout_fragment_qr.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\layout\\fragment_qr.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\drawable_ic_chevron_right.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\drawable\\ic_chevron_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\layout_item_refaccion.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\layout\\item_refaccion.xml"
+    },
+    {
+        "merged": "com.techapp-debug-64:/menu_menu_bottom_nav.xml.flat",
+        "source": "com.techapp-main-66:/menu/menu_bottom_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\drawable\\ic_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\layout_fragment_finalizar.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\layout\\fragment_finalizar.xml"
+    },
+    {
+        "merged": "com.techapp-debug-64:/navigation_nav_graph.xml.flat",
+        "source": "com.techapp-main-66:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\layout_custom_barcode_scanner.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\layout\\custom_barcode_scanner.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\menu_menu_main.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\menu\\menu_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\drawable_bg_estado_chip.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\drawable\\bg_estado_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\layout_item_historial.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\layout\\item_historial.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\layout_fragment_perfil.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\layout\\fragment_perfil.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\color_bottom_nav_colors.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\color\\bottom_nav_colors.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-debug-64:\\layout_fragment_reparacion.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.10.2\\com.techapp-main-66:\\layout\\fragment_reparacion.xml"
+    }
+]

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <ProgressBar
+            android:id="@+id/progressDetalle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone" />
+
+        <!-- Card: Información del equipo -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="@color/surface">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="INFORMACIÓN DEL EQUIPO"
+                    android:textSize="11sp"
+                    android:textColor="@color/accent"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.1"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView android:id="@+id/tvFolioDetalle"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textStyle="bold" android:textColor="@color/text_primary"
+                    android:textSize="18sp" android:layout_marginBottom="4dp" />
+
+                <TextView android:id="@+id/tvEstadoDetalle"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:paddingHorizontal="12dp" android:paddingVertical="4dp"
+                    android:background="@drawable/bg_estado_chip"
+                    android:textSize="11sp" android:textStyle="bold"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView android:id="@+id/tvClienteDetalle"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary" android:textSize="15sp"
+                    android:layout_marginBottom="4dp" />
+
+                <TextView android:id="@+id/tvEquipoDetalle"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/text_secondary" android:textSize="14sp"
+                    android:layout_marginBottom="4dp" />
+
+                <TextView android:id="@+id/tvSerieDetalle"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/text_secondary" android:textSize="13sp"
+                    android:layout_marginBottom="8dp" />
+
+                <View android:layout_width="match_parent" android:layout_height="1dp"
+                    android:background="@color/divider" android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Problema reportado" android:textColor="@color/text_hint"
+                    android:textSize="12sp" android:layout_marginBottom="2dp" />
+
+                <TextView android:id="@+id/tvProblemaDetalle"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary" android:textSize="14sp"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Diagnóstico" android:textColor="@color/text_hint"
+                    android:textSize="12sp" android:layout_marginBottom="2dp" />
+
+                <TextView android:id="@+id/tvDiagnosticoDetalle"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary" android:textSize="14sp"
+                    android:layout_marginBottom="4dp" />
+
+                <TextView android:id="@+id/tvFechaDetalle"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/text_hint" android:textSize="12sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Card: Acciones -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="@color/surface">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="ACCIONES" android:textSize="11sp"
+                    android:textColor="@color/accent" android:textStyle="bold"
+                    android:letterSpacing="0.1" android:layout_marginBottom="12dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnDiagnostico"
+                    android:layout_width="match_parent" android:layout_height="48dp"
+                    android:text="📋  Registrar Diagnóstico"
+                    android:layout_marginBottom="8dp"
+                    app:cornerRadius="8dp"
+                    android:backgroundTint="@color/btn_diagnostico" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnReparacion"
+                    android:layout_width="match_parent" android:layout_height="48dp"
+                    android:text="🔧  Registrar Reparación"
+                    android:layout_marginBottom="8dp"
+                    app:cornerRadius="8dp"
+                    android:backgroundTint="@color/btn_reparacion" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRefacciones"
+                    android:layout_width="match_parent" android:layout_height="48dp"
+                    android:text="📦  Solicitar Refacciones"
+                    android:layout_marginBottom="8dp"
+                    app:cornerRadius="8dp"
+                    android:backgroundTint="@color/btn_refacciones" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnFinalizar"
+                    android:layout_width="match_parent" android:layout_height="48dp"
+                    android:text="✅  Finalizar Servicio"
+                    app:cornerRadius="8dp"
+                    android:backgroundTint="@color/btn_finalizar" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Card: Historial -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="@color/surface">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="HISTORIAL" android:textSize="11sp"
+                    android:textColor="@color/accent" android:textStyle="bold"
+                    android:letterSpacing="0.1" android:layout_marginBottom="8dp" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvHistorial"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>
